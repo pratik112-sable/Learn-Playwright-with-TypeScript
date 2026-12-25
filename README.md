@@ -560,30 +560,6 @@ Playwright-Automation/
 
 ---
 
-# 🎯 Learning Roadmap
-
-- [ ] Introduction to Playwright
-- [ ] JavaScript Fundamentals
-- [ ] TypeScript Fundamentals
-- [ ] Playwright Installation
-- [ ] Locators and Selectors
-- [ ] Browser, Context, and Page
-- [ ] Handling Web Elements
-- [ ] Auto-Waiting and Assertions
-- [ ] Handling Dropdowns, Alerts, and Frames
-- [ ] Mouse and Keyboard Actions
-- [ ] Handling Windows and Tabs
-- [ ] API Testing
-- [ ] Page Object Model (POM)
-- [ ] Fixtures and Hooks
-- [ ] Parallel Execution
-- [ ] Screenshot and Video
-- [ ] Trace Viewer and Debugging
-- [ ] HTML Reporting
-- [ ] GitHub Integration
-- [ ] CI/CD Integration
-
----
 
 **Happy Learning! 🚀**
 
